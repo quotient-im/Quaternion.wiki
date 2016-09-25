@@ -22,9 +22,10 @@
 * Structured roomlist (such as 1-on-1's/Favourites/Low priority/...)
 * Ability to browse the server room directory
 * Markdown or a similar simple rich-text input support
-* E2E crypto
 
 ## Postponed
+* E2E crypto
+* Calls (WebRTC) support
 * Multiple accounts
 
 
