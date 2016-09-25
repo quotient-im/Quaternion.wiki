@@ -21,6 +21,7 @@
 * [Tab-completion of user names](https://github.com/Fxrh/Quaternion/issues/46)
 * Structured roomlist (such as 1-on-1's/Favourites/Low priority/...)
 * Ability to browse the server room directory
+* Local echo when sending messages
 * Markdown or a similar simple rich-text input support
 
 ## Postponed
