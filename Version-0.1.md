@@ -8,6 +8,12 @@
 * create new rooms
 * invite others to his rooms
 
+# Done
+* Login-Join Room-See Messages-Write Messages flow
+* Displaying Rich Text in messages
+* Multiple accounts
+* [Tab-completion of user names](https://github.com/Fxrh/Quaternion/issues/46)
+
 #TODOs
 ## Release Blockers
 * [Account registration](https://github.com/Fxrh/Quaternion/issues/29)
@@ -18,7 +24,6 @@
 * Support more event types, so we don't have as many "Unknown events"
 
 ## Nice to have
-* [Tab-completion of user names](https://github.com/Fxrh/Quaternion/issues/46)
 * Structured roomlist (such as 1-on-1's/Favourites/Low priority/...)
 * Ability to browse the server room directory
 * Local echo when sending messages
@@ -27,8 +32,3 @@
 ## Postponed
 * E2E crypto
 * Calls (WebRTC) support
-* Multiple accounts
-
-
-
-
