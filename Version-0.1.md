@@ -13,15 +13,15 @@
 * Displaying Rich Text in messages
 * Multiple accounts
 * [Tab-completion of user names](https://github.com/Fxrh/Quaternion/issues/46)
+* [Invite users](https://github.com/Fxrh/Quaternion/issues/26)
 
 #TODOs
 ## Release Blockers
 * [Account registration](https://github.com/Fxrh/Quaternion/issues/29)
 * [create rooms](https://github.com/Fxrh/Quaternion/issues/30)
-* [Invite users](https://github.com/Fxrh/Quaternion/issues/26)
 
 ## Release Goals
-* Support more event types, so we don't have as many "Unknown events"
+* Support more event types, so we don't have so many "Unknown events"
 
 ## Nice to have
 * Structured roomlist (such as 1-on-1's/Favourites/Low priority/...)
