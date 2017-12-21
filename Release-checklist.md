@@ -1,7 +1,9 @@
 Pre-check:
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
 - [ ] The most recent commit successfully builds:
-  - [ ] locally ("Rebuild" in Qt Creator succeeds);
+  - [ ] locally ("Rebuild" in Qt Creator succeeds); before building, check:
+    - [ ] the Quaternion branch and commit
+    - [ ] and which branch/commit is super-project-pointer in libqmc
   - [ ] on all platforms at Travis CI: [![Quaternion-master@Travis](https://img.shields.io/travis/QMatrixClient/Quaternion/master.svg)](https://travis-ci.org/QMatrixClient/Quaternion/branches);
   - [ ] at AppVeyor CI: [![Quaternion-master@AppVeyor](https://img.shields.io/appveyor/ci/QMatrixClient/quaternion/master.svg?logo=appveyor)](https://ci.appveyor.com/project/QMatrixClient/quaternion).
 
