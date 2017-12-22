@@ -12,7 +12,7 @@ Actions:
 - [ ] Make/ask to make a screenshot highlighting new features
 - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] Check that contents of README.md and BUILDING.md are up-to-date
-- [ ] Write release notes at Wiki:
+- [ ] Go to the [Releases page](https://github.com/QMatrixClient/Quaternion/releases) and make a draft for release notes:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
 - [ ] Commit to git; make and push a Git tag in the format "v###"
