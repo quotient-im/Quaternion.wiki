@@ -15,16 +15,16 @@ Actions:
 - [ ] Go to the [Releases page](https://github.com/QMatrixClient/Quaternion/releases) and make a draft for release notes:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
-- [ ] Commit to git; make and push a Git tag in the format "v###"
-- [ ] Create a release at GitHub based on this tag
-  - [ ] Copy the text from Wiki to the release page
-  - [ ] Delete the release notes text at Wiki
-  - [ ] Update the [Releases Wiki page](./Releases)
+- [ ] `git commit && git push`
 - [ ] Prepare Windows binaries:
   - [ ] Download built archives from AppVeyor
   - [ ] Open each archive and delete unneeded Qt parts from it (FIXME: it should be done in `.appveyor.yaml`)
   - [ ] Rename the archives to quaternion_windows_##bit.zip
   - [ ] Upload the archives
+- [ ] Finalise the release at GitHub:
+  - [ ] Fill in the tag ("v###")
+  - [ ] Publish release notes
+  - [ ] Update the [Releases Wiki page](./Releases)
 - [ ] Update the topic in #quaternion
 - [ ] Update [AppVeyor project settings](https://ci.appveyor.com/project/QMatrixClient/quaternion/settings):
   - [ ] Update the build version format with the next planned version or `<current version>.git-master-${build}`
