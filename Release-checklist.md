@@ -11,7 +11,7 @@ Actions:
 - [ ] Rebuild and smoke-test the application
 - [ ] Make/ask to make a screenshot highlighting new features
 - [ ] Add a screenshot to the gallery and update it in the source tree
-- [ ] Check that contents of README.md and BUILDING.md (to be made) are up-to-date
+- [ ] Check that contents of README.md and BUILDING.md are up-to-date
 - [ ] Write release notes at Wiki:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
