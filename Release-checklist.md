@@ -24,7 +24,7 @@ Actions:
 - [ ] Finalise the release at GitHub:
   - [ ] Fill in the tag ("v###")
   - [ ] Publish release notes
-  - [ ] Update the [Releases Wiki page](./Releases)
+  - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update the topic in #quaternion
 - [ ] Update [AppVeyor project settings](https://ci.appveyor.com/project/QMatrixClient/quaternion/settings):
   - [ ] Update the build version format with the next planned version or `<current version>.git-master-${build}`
