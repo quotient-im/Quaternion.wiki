@@ -15,6 +15,7 @@ Actions:
 - [ ] Go to the [Releases page](https://github.com/QMatrixClient/Quaternion/releases) and make a draft for release notes:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
+- [ ] Add a release record to `linux/com.github.quaternion.appdata.xml`
 - [ ] `git commit && git push`
 - [ ] Prepare Windows binaries:
   - [ ] Download built archives from AppVeyor
