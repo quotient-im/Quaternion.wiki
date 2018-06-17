@@ -9,8 +9,9 @@ Pre-check:
 Actions:
 - [ ] Update the version number in `main.cpp`
 - [ ] Rebuild and smoke-test the application
-- [ ] Make/ask to make a screenshot highlighting new features
-- [ ] Add a screenshot to the gallery and update it in the source tree
+- Except micro releases:
+  - [ ] Make/ask to make a screenshot highlighting new features
+  - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] Check that contents of README.md and BUILDING.md are up-to-date
 - [ ] Go to the [Releases page](https://github.com/QMatrixClient/Quaternion/releases) and make a draft for release notes:
   - [ ] Thank all contributors whose commits landed in this release
