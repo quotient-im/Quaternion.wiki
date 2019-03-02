@@ -20,13 +20,12 @@ Actions:
   - [ ] Describe all notable fixes/enhancements
 - [ ] Add a release record to `linux/com.github.quaternion.appdata.xml`
 - [ ] `git commit && git push`
-- [ ] Prepare Windows binaries:
-  - [ ] Download built archives from AppVeyor
-  - [ ] Open each archive and delete unneeded Qt parts from it (FIXME: it should be done in `.appveyor.yaml`)
-  - [ ] Rename the archives to quaternion_windows_##bit.zip
-  - [ ] Upload the archives
+- [ ] Prepare the Windows package:
+  - [ ] Download the built archive from AppVeyor
+  - [ ] Rename the archive to quaternion_windows.zip
+  - [ ] Attach the archive to the GitHub release
 - [ ] Finalise the release at GitHub:
-  - [ ] Fill in the tag ("v###")
+  - [ ] Fill in the tag (plain version, no more leading `v`/`rc`)
   - [ ] Publish release notes
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update the topic in #quaternion
@@ -35,9 +34,9 @@ Actions:
 
 Post-check:
 - [ ] Open the release page in Incognito/Privacy mode; check:
-  - [ ] the version (should be "Version ###");
-  - [ ] the Git tag (should be "v###");
-  - [ ] the screenshot;
-  - [ ] download both Windows archives, unpack and smoke-test.
+  - [ ] the version (should be "Version ###")
+  - [ ] the Git tag
+  - [ ] the screenshot
+  - [ ] download both Windows archives, unpack and smoke-test
 
 - [ ] Congratulate everyone and have a drink :)
