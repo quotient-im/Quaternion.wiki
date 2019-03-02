@@ -9,6 +9,8 @@ Pre-check:
 Actions:
 - [ ] Update the version number in `main.cpp`
 - [ ] Rebuild and smoke-test the application
+  - [ ] Building should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
+- [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
 - Except micro releases:
   - [ ] Make/ask to make a screenshot highlighting new features
   - [ ] Add a screenshot to the gallery and update it in the source tree
@@ -28,9 +30,8 @@ Actions:
   - [ ] Publish release notes
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update the topic in #quaternion
-- [ ] Update [AppVeyor project settings](https://ci.appveyor.com/project/QMatrixClient/quaternion/settings):
-  - [ ] Update the build version format with the next planned version or `<current version>.git-master-${build}`
-  - [ ] Reset the build counter to 1
+- [ ] Add '+git' to the version number in 'main.cpp'
+- [ ] `git commit && git push`
 
 Post-check:
 - [ ] Open the release page in Incognito/Privacy mode; check:
