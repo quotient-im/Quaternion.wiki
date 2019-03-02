@@ -8,6 +8,7 @@ Pre-check:
 
 Actions:
 - [ ] Update the version number in `main.cpp`
+- [ ] Update the dependent library version in `CMakeLists.txt`
 - [ ] Rebuild and smoke-test the application
   - [ ] Building should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
