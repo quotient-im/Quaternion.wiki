@@ -23,7 +23,7 @@ Actions:
 - [ ] `git commit && git push`
 - [ ] Prepare the Windows package:
   - [ ] Download the built archive from AppVeyor
-  - [ ] Rename the archive to quaternion_windows.zip
+  - [ ] Unpack and smoke-test
   - [ ] Attach the archive to the GitHub release
 - [ ] Finalise the release at GitHub:
   - [ ] Fill in the tag (plain version, no more leading `v`/`rc`)
@@ -32,6 +32,7 @@ Actions:
 - [ ] Update the topic in #quaternion
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
+- [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
 
 Post-check:
 - [ ] Open the release page in Incognito/Privacy mode; check:
