@@ -9,4 +9,4 @@
 * [0.0.9.4](https://github.com/QMatrixClient/Quaternion/releases/tag/v0.0.9.4-beta) (beta 2019-03-03, release TBD)
 
 # Future
-* [0.1](https://github.com/QMatrixClient/Quaternion/projects/2#column-1699784) (ca. 1H 2018)
+* [0.1](https://github.com/QMatrixClient/Quaternion/projects/2#column-1699784) (ca. 2H 2019)
