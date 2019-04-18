@@ -9,6 +9,7 @@ Pre-check:
 - [ ] Rebuild and smoke-test the application
   - [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
+- [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
 - [ ] Check that contents of README.md and BUILDING.md are up-to-date
 
 Actions:
