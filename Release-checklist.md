@@ -6,11 +6,11 @@ Pre-check:
   - [ ] Travis CI: [![Quaternion-master@Travis](https://img.shields.io/travis/QMatrixClient/Quaternion/master.svg)](https://travis-ci.org/QMatrixClient/Quaternion/branches);
   - [ ] AppVeyor CI: [![Quaternion-master@AppVeyor](https://img.shields.io/appveyor/ci/QMatrixClient/quaternion/master.svg?logo=appveyor)](https://ci.appveyor.com/project/QMatrixClient/quaternion).
 - [ ] Make sure the dependent library version in `CMakeLists.txt` is up-to-date
-- [ ] Rebuild and smoke-test the application
-  - [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
+- [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
-- [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
 - [ ] Check that contents of README.md and BUILDING.md are up-to-date
+- [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
+- [ ] Rebuild and smoke-test the application
 
 Actions:
 - [ ] Update the version number in `main.cpp`
