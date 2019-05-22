@@ -3,8 +3,8 @@ Pre-check:
 - [ ] Check the latest branch/commit:
   - [ ] in the Quaternion repo
   - [ ] in libqmc (mind `super-project-pointer`)
-  - [ ] Travis CI: [![Quaternion-master@Travis](https://img.shields.io/travis/QMatrixClient/Quaternion/master.svg)](https://travis-ci.org/QMatrixClient/Quaternion/branches);
-  - [ ] AppVeyor CI: [![Quaternion-master@AppVeyor](https://img.shields.io/appveyor/ci/QMatrixClient/quaternion/master.svg?logo=appveyor)](https://ci.appveyor.com/project/QMatrixClient/quaternion).
+  - [ ] Travis CI: [![Quaternion-master@Travis](https://img.shields.io/travis/quotient-im/Quaternion/master.svg)](https://travis-ci.org/quotient-im/Quaternion/branches);
+  - [ ] AppVeyor CI: [![Quaternion-master@AppVeyor](https://img.shields.io/appveyor/ci/Quotient/quaternion/master.svg?logo=appveyor)](https://ci.appveyor.com/project/Quotient/quaternion).
 - [ ] Make sure the dependent library version in `CMakeLists.txt` is up-to-date
 - [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
