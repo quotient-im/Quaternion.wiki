@@ -2,7 +2,7 @@ Pre-check:
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
 - [ ] Check the latest branch/commit:
   - [ ] in the Quaternion repo
-  - [ ] in libqmc (mind `super-project-pointer`)
+  - [ ] in the Quotient repo (mind `super-project-pointer`)
   - [ ] Travis CI: [![Quaternion-master@Travis](https://img.shields.io/travis/quotient-im/Quaternion/master.svg)](https://travis-ci.org/quotient-im/Quaternion/branches);
   - [ ] AppVeyor CI: [![Quaternion-master@AppVeyor](https://img.shields.io/appveyor/ci/Quotient/quaternion/master.svg?logo=appveyor)](https://ci.appveyor.com/project/Quotient/quaternion).
 - [ ] Make sure the dependent library version in `CMakeLists.txt` is up-to-date
