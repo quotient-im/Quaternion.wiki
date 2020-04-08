@@ -14,11 +14,11 @@
 * Multiple accounts
 * [Tab-completion of user names](https://github.com/Fxrh/Quaternion/issues/46)
 * [Invite users](https://github.com/Fxrh/Quaternion/issues/26)
+* [create rooms](https://github.com/Fxrh/Quaternion/issues/30)
 
-#TODOs
+# TODOs
 ## Release Blockers
 * [Account registration](https://github.com/Fxrh/Quaternion/issues/29)
-* [create rooms](https://github.com/Fxrh/Quaternion/issues/30)
 
 ## Release Goals
 * Support more event types, so we don't have so many "Unknown events"
