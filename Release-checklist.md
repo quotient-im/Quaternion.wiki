@@ -16,7 +16,7 @@ Actions:
 - [ ] Update the version number in `main.cpp`
 - [ ] Make/ask to make a screenshot highlighting new features
   - [ ] Add a screenshot to the gallery and update it in the source tree
-- [ ] Go to the [Releases page](https://github.com/QMatrixClient/Quaternion/releases) and make a draft for release notes:
+- [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and make a draft for release notes:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
 - [ ] Add a release record to `linux/com.github.quaternion.appdata.xml`
