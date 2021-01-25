@@ -21,6 +21,8 @@
 - [x] Local echo when sending messages
 - [x] Markdown or a similar simple rich-text input support
 
+Full list of things to do: https://github.com/quotient-im/Quaternion/projects/2#column-1618210
+
 ## Postponed
 * E2E crypto
 * Calls (WebRTC) support
