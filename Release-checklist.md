@@ -4,9 +4,7 @@ Pre-check:
   - [ ] in the Quaternion repo
   - [ ] in the Quotient repo (mind `super-project-pointer`)
   - [ ] ![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)
-- [ ] Make sure versions in `CMakeLists.txt` are up-to-date
-  - [ ] Quaternion
-  - [ ] Dependencies (Quotient, Qt Keychain)
+- [ ] Make sure dependent versions in `CMakeLists.txt` are up-to-date (Quotient, Qt Keychain)
 - [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
@@ -14,7 +12,7 @@ Pre-check:
 - [ ] Rebuild and smoke-test the application
 
 Actions:
-- [ ] Update the version number in `main.cpp`
+- [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
 - [ ] Make/ask to make a screenshot highlighting new features
   - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and make a draft for release notes:
