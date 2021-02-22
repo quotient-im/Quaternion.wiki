@@ -5,10 +5,10 @@ Pre-check:
   - [ ] in the Quotient repo (mind `super-project-pointer`)
   - [ ] ![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)
 - [ ] Make sure dependent versions in `CMakeLists.txt` are up-to-date (Quotient, Qt Keychain)
-- [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
-- [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
-- [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
 - [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
+  - [ ] If needed, update the list of languages in `CMakeLists.txt`
+- [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
+- [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
 - [ ] Rebuild and smoke-test the application
 
 Actions:
