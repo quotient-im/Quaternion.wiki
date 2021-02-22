@@ -4,7 +4,9 @@ Pre-check:
   - [ ] in the Quaternion repo
   - [ ] in the Quotient repo (mind `super-project-pointer`)
   - [ ] ![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)
-- [ ] Make sure the dependent library version in `CMakeLists.txt` is up-to-date
+- [ ] Make sure versions in `CMakeLists.txt` are up-to-date
+  - [ ] Quaternion
+  - [ ] Dependencies (Quotient, Qt Keychain)
 - [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Run Clang-Tidy/Clazy analysis in Qt Creator
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
