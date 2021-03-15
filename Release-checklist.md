@@ -23,6 +23,7 @@ Actions:
 - [ ] Finalise the release at GitHub:
   - [ ] Fill in the tag (plain version, no more leading `v`/`rc`)
   - [ ] Publish release notes
+  - [ ] Check the pre-release checkbox if this version is a beta or release candidate
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update the topic in #quaternion
 - [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
