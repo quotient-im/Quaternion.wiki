@@ -26,8 +26,9 @@ Actions:
   - [ ] Publish release notes
   - [ ] Check the pre-release checkbox if this version is a beta or release candidate
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
-- [ ] Update the topic in #quaternion
 - [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
+- [ ] Update the topic in #quaternion
+- [ ] Post a TWIM update
 
 Post-release:
 - [ ] Open the release page in Incognito/Privacy mode; check:
