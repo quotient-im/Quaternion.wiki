@@ -1,4 +1,5 @@
 Pre-check:
+- [ ] Disable GitHub bot in `#quotient` before proceeding
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
 - [ ] Check the latest branch/commit:
   - [ ] in the Quaternion repo
@@ -7,9 +8,9 @@ Pre-check:
 - [ ] Make sure dependent versions in `CMakeLists.txt` are up-to-date (Quotient, Qt Keychain)
 - [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
-- [ ] `cmake --build . --target trbase` should not change `quaternion_en.ts`; if it does, review, commit and push the changes before proceeding
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
 - [ ] Rebuild and smoke-test the application
+- [ ] If `quaternion_en.ts` is changed, review, commit and push the changes before proceeding
 
 Actions:
 - [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
@@ -36,5 +37,6 @@ Post-release:
   - [ ] download both Windows archives, unpack and smoke-test
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
+- [ ] Enable GitHub bot in `#quotient`
 
 - [ ] Congratulate everyone and have a drink :)
