@@ -1,5 +1,7 @@
 Pre-check:
 - [ ] Disable GitHub bot in `#quotient` before proceeding
+- [ ] Make/ask to make a screenshot highlighting new features
+  - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
 - [ ] Check the latest branch/commit:
   - [ ] in the Quaternion repo
@@ -14,8 +16,6 @@ Pre-check:
 
 Actions:
 - [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
-- [ ] Make/ask to make a screenshot highlighting new features
-  - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and make a draft for release notes:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
@@ -24,7 +24,6 @@ Actions:
 - [ ] Finalise the release at GitHub:
   - [ ] Fill in the tag (plain version, no more leading `v`/`rc`)
   - [ ] Publish release notes
-  - [ ] Check the pre-release checkbox if this version is a beta or release candidate
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
 - [ ] Update the topic in #quaternion
@@ -35,7 +34,8 @@ Post-release:
   - [ ] the version (should be "Version ###")
   - [ ] the Git tag
   - [ ] the screenshot
-  - [ ] download both Windows archives, unpack and smoke-test
+  - [ ] Check the pre-release checkbox if this version is a beta or release candidate
+  - [ ] download and smoke-test a binary
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
 - [ ] Enable GitHub bot in `#quotient`
