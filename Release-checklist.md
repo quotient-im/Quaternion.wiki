@@ -20,6 +20,7 @@ Actions:
   - [ ] Thank all contributors whose commits landed in this release
   - [ ] Describe all notable fixes/enhancements
 - [ ] Add a release record to `linux/com.github.quaternion.appdata.xml`
+  - [ ] Copy a summary of changes to the release `<description>`
 - [ ] `git commit && git push`
 - [ ] Finalise the release at GitHub:
   - [ ] Fill in the tag (plain version, no more leading `v`/`rc`)
