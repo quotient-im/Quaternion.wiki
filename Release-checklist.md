@@ -10,6 +10,7 @@ Pre-check:
 - [ ] Make sure dependent versions in `CMakeLists.txt` are up-to-date (Quotient, Qt Keychain)
 - [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
+  - [ ] Unset `actual` tag _after merging_
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
 - [ ] Rebuild and smoke-test the application
 - [ ] If `quaternion_en.ts` is changed, review, commit and push the changes before proceeding
