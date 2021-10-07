@@ -6,7 +6,7 @@ Pre-check:
 - [ ] Check the latest branch/commit:
   - [ ] in the Quaternion repo
   - [ ] in the Quotient repo (mind `super-project-pointer`)
-  - [ ] ![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)
+  - [ ] [![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)](https://github.com/quotient-im/Quaternion/actions)
 - [ ] Make sure dependent versions in `CMakeLists.txt` are up-to-date (Quotient, Qt Keychain)
 - [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
