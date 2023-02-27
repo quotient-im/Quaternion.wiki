@@ -33,7 +33,7 @@ Actions:
 
 Post-release:
 - [ ] Open the release page in Incognito/Privacy mode; check:
-  - [ ] the version (should be "Version ###")
+  - [ ] the version (should be "###")
   - [ ] the Git tag
   - [ ] the screenshot
   - [ ] Check the pre-release checkbox if this version is a beta or release candidate
@@ -41,5 +41,3 @@ Post-release:
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
 - [ ] Enable GitHub bot in `#quotient`
-
-- [ ] Congratulate everyone and have a drink :)
