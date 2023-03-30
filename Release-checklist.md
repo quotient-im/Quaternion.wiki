@@ -1,5 +1,4 @@
 Pre-check:
-- [ ] Disable GitHub bot in `#quotient` before proceeding
 - [ ] Make/ask to make a screenshot highlighting new features
   - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
@@ -40,4 +39,3 @@ Post-release:
   - [ ] download and smoke-test a binary
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
-- [ ] Enable GitHub bot in `#quotient`
