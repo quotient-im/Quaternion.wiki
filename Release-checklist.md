@@ -11,8 +11,8 @@ Pre-check:
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
   - [ ] Unset `actual` tag _after merging_
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
-- [ ] Rebuild and smoke-test the application
 - [ ] If `quaternion_en.ts` is changed, review, commit and push the changes before proceeding
+- [ ] Rebuild and smoke-test the application
 
 Actions:
 - [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
