@@ -2,11 +2,11 @@ Pre-check:
 - [ ] Make/ask to make a screenshot highlighting new features
   - [ ] Add a screenshot to the gallery and update it in the source tree
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
-- [ ] Check the latest branch/commit:
+- [ ] Check the correct branch/commit:
   - [ ] in the Quaternion repo
   - [ ] in the Quotient repo (mind `super-project-pointer`)
   - [ ] [![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)](https://github.com/quotient-im/Quaternion/actions)
-- [ ] Make sure dependent versions in `CMakeLists.txt` are up-to-date (Quotient, Qt Keychain)
+- [ ] Make sure the required version of libQuotient in `CMakeLists.txt` is up-to-date
 - [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
   - [ ] Unset `actual` tag _after merging_
@@ -23,7 +23,7 @@ Actions:
   - [ ] Copy a summary of changes to the release `<description>`
 - [ ] `git commit && git push`
 - [ ] Finalise the release at GitHub:
-  - [ ] Fill in the tag (plain version, no more leading `v`/`rc`)
+  - [ ] Fill in the tag ("N.M.L", not "vN.M.L")
   - [ ] Publish release notes
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
@@ -32,10 +32,10 @@ Actions:
 
 Post-release:
 - [ ] Open the release page in Incognito/Privacy mode; check:
-  - [ ] the version (should be "###")
+  - [ ] the version
   - [ ] the Git tag
   - [ ] the screenshot
   - [ ] Check the pre-release checkbox if this version is a beta or release candidate
-  - [ ] download and smoke-test a binary
+  - [ ] download and smoke-test the flatpak
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
