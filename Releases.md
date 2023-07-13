@@ -9,4 +9,4 @@
 * [0.0.9.4](https://github.com/QMatrixClient/Quaternion/releases/tag/0.0.9.4) (beta 2019-03-03, released 2019-04-29)
 * [0.0.95](https://github.com/quotient-im/Quaternion/releases/tag/0.0.95) (beta 2020-10-23, released 2021-09-24)
   * [0.0.95.1](https://github.com/quotient-im/Quaternion/releases/tag/0.0.95.1) (released 2021-10-07)
-* [0.0.96 beta2](https://github.com/quotient-im/Quaternion/releases/tag/0.0.95-beta2) (2023-07-13)
+* [0.0.96](https://github.com/quotient-im/Quaternion/releases/tag/0.0.95-beta2) (beta1 2023-04-02, beta2 2023-07-13)
