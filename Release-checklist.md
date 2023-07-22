@@ -4,29 +4,31 @@ Pre-check:
 - [ ] There are no pending issues in the Roadmap for this release (if there are, move them away or close them)
 - [ ] Check the correct branch/commit:
   - [ ] in the Quaternion repo
-  - [ ] in the Quotient repo (mind `super-project-pointer`)
+  - [ ] Quotient repo submodule ref
   - [ ] [![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)](https://github.com/quotient-im/Quaternion/actions)
 - [ ] Make sure the required version of libQuotient in `CMakeLists.txt` is up-to-date
 - [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
-  - [ ] Unset `actual` tag _after merging_
+  - [ ] Unset the branch tag _after merging_
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
 - [ ] If `quaternion_en.ts` is changed, review, commit and push the changes before proceeding
 - [ ] Rebuild and smoke-test the application
 
 Actions:
 - [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
-- [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and make a draft for release notes:
-  - [ ] Thank all contributors whose commits landed in this release
-  - [ ] Describe all notable fixes/enhancements
 - [ ] Add a release record to `linux/com.github.quaternion.appdata.xml`
   - [ ] Copy a summary of changes to the release `<description>`
-- [ ] `git commit && git push`
-- [ ] Finalise the release at GitHub:
-  - [ ] Fill in the tag ("N.M.L", not "vN.M.L")
+- [ ] `git commit`
+- [ ] `git tag N.M.L && git push --tags`
+- [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
+  - [ ] Download and smoke-test the binary (check the version!)
+  - [ ] Merge the PR
+- [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and open the already pending draft:
+  - [ ] Check the tag (must be the same as above)
+  - [ ] Thank all contributors whose commits landed in this release
+  - [ ] Describe all notable fixes/enhancements
   - [ ] Publish release notes
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
-- [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
 - [ ] Update the topic in #quaternion
 - [ ] Post a TWIM update
 
@@ -36,6 +38,5 @@ Post-release:
   - [ ] the Git tag
   - [ ] the screenshot
   - [ ] Check the pre-release checkbox if this version is a beta or release candidate
-  - [ ] download and smoke-test the flatpak
 - [ ] Add '+git' to the version number in 'main.cpp'
 - [ ] `git commit && git push`
