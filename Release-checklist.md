@@ -15,19 +15,19 @@ Pre-check:
 - [ ] If `quaternion_en.ts` is changed, review, commit and push the changes before proceeding
 
 Actions:
+- [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and make a new draft:
+  - [ ] Set the tag (N.M.L, must not exist yet)
+  - [ ] Describe all notable fixes/enhancements
+  - [ ] Thank all contributors whose commits landed in this release
 - [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
 - [ ] Add a release record to `linux/com.github.quaternion.appdata.xml`
-  - [ ] Copy a summary of changes to the release `<description>`
+  - [ ] Copy a summary of changes from the draft at GH to the release `<description>`
 - [ ] `git commit`
 - [ ] `git tag N.M.L && git push --tags`
 - [ ] Update [Flathub repo](https://github.com/flathub/com.github.quaternion)
-  - [ ] Download and smoke-test the binary (check the version!)
+  - [ ] Download and smoke-test the binary (check the version!); if something is off, delete the tag locally and on remotes, fix-commit-push, check that GitHub Actions are green, set again and push the same tag; a new Flathub build should start automatically
   - [ ] Merge the PR
-- [ ] Go to the [Releases page](https://github.com/quotient-im/Quaternion/releases) and open the already pending draft:
-  - [ ] Check the tag (must be the same as above)
-  - [ ] Thank all contributors whose commits landed in this release
-  - [ ] Describe all notable fixes/enhancements
-  - [ ] Publish release notes
+- [ ] Publish release notes
   - [ ] Update the [Releases Wiki page](../wiki/Releases)
 - [ ] Update the topic in #quaternion
 - [ ] Post a TWIM update
