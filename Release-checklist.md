@@ -7,7 +7,7 @@ Pre-check:
   - [ ] Quotient repo submodule ref
   - [ ] [![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)](https://github.com/quotient-im/Quaternion/actions)
 - [ ] Make sure the required version of libQuotient in `CMakeLists.txt` is up-to-date
-- [ ] [Pull translations](https://lokalise.co/download/730769035bbc328c31e863.62506391/)
+- [ ] [Pull translations](https://app.lokalise.com/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
   - [ ] Unset the branch tag _after merging_
 - [ ] Check that contents of README.md, SECURITY.md, and BUILDING.md are up-to-date
