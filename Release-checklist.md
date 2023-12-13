@@ -5,7 +5,7 @@ Pre-check:
 - [ ] Check the correct branch/commit:
   - [ ] in the Quaternion repo
   - [ ] Quotient repo submodule ref
-  - [ ] [![GitHub Actions](https://github.com/quotient-im/Quaternion/workflows/CI/badge.svg)](https://github.com/quotient-im/Quaternion/actions)
+  - [ ] CI: [![CI Status](https://img.shields.io/github/actions/workflow/status/quotient-im/Quaternion/ci.yml)](https://github.com/quotient-im/Quaternion/actions)
 - [ ] Make sure the required version of libQuotient in `CMakeLists.txt` is up-to-date
 - [ ] [Pull translations](https://app.lokalise.com/download/730769035bbc328c31e863.62506391/)
   - [ ] If needed, update the list of languages in `CMakeLists.txt`
