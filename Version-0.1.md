@@ -14,6 +14,7 @@
 
 ## Additional goals
 - [x] Support more event types, so we don't have so many "Unknown events"
+- [x] E2E crypto
 
 ## Nice to have
 - [x] Structured roomlist (such as 1-on-1's/Favourites/Low priority/...)
@@ -24,5 +25,4 @@
 Full list of things to do: https://github.com/quotient-im/Quaternion/projects/2#column-1618210
 
 ## Postponed
-* E2E crypto
 * Calls (WebRTC) support
