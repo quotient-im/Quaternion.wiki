@@ -22,8 +22,9 @@ Actions:
 - [ ] Update the version number in `main.cpp` and `CMakeLists.txt`
 - [ ] Add a release record to `linux/io.github.quotient_im.Quaternion.appdata.xml`
   - [ ] Copy a summary of changes from the draft at GH to the release `<description>`
-- [ ] `git commit`
-- [ ] `git tag -a N.M.L && git push --follow-tags`
+- [ ] `git commit && git push`
+- [ ] Make sure CI passes
+- [ ] `git tag -a N.M.L && git push --tags`
 - [ ] Update [Flathub repo](https://github.com/flathub/io.github.quotient_im.Quaternion)
   - [ ] Download and smoke-test the binary (check the version!); if something is off, delete the tag locally and on remotes, fix-commit-push, check that GitHub Actions are green, set again and push the same tag; a new Flathub build should start automatically
   - [ ] Merge the PR
