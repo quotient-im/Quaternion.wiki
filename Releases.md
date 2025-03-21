@@ -12,3 +12,4 @@
 * [0.0.96](https://github.com/quotient-im/Quaternion/releases/tag/0.0.96) (beta1 2023-04-02, beta4 2023-07-29, released 2024-01-12)
   * [0.0.96.1](https://github.com/quotient-im/Quaternion/releases/tag/0.0.96.1) (released 2024-02-19)
 * [0.0.97](https://github.com/quotient-im/Quaternion/releases/tag/0.0.97): beta1 2024-11-03, beta2 2025-01-25, released 2025-11-02
+  * [0.0.97.1](https://github.com/quotient-im/Quaternion/releases/tag/0.0.97.1) (released 2024-03-21)
