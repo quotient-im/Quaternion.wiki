@@ -24,14 +24,15 @@ Actions:
   - [ ] Copy a summary of changes from the draft at GH to the release `<description>`
 - [ ] `git commit && git push`
 - [ ] Make sure CI passes
+- [ ] Save the release notes as a draft and close the tab
 - [ ] `git tag -a N.M.L && git push --tags`
 - [ ] Update [Flathub repo](https://github.com/flathub/io.github.quotient_im.Quaternion)
   - [ ] Download and smoke-test the binary (check the version!); if something is off, delete the tag locally and on remotes, fix-commit-push, check that GitHub Actions are green, set again and push the same tag; a new Flathub build should start automatically
   - [ ] Merge the PR
-- [ ] Refresh the page with the version release notes
-  - [ ] Check that it shows "Existing tag" now
+- [ ] Open the release notes again
+  - [ ] Check that it now shows "Existing tag" and has the built binaries attached
   - [ ] Publish
-  - [ ] Update the [Releases Wiki page](../wiki/Releases)
+  - [ ] Update the [Releases Wiki page](https://github.com/quotient-im/Quaternion/wiki/Releases)
 - [ ] Update the topic in #quaternion
 - [ ] Post a TWIM update
 
